@@ -1,18 +1,14 @@
 ### Hamza Miladin
 
-Full-Stack & Application Security Engineer. Building AI-powered security tooling.
+Security-first DevOps engineer. I build AWS infrastructure as code and the pipelines that ship to it, with a background in full-stack development and penetration testing.
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=hamzamiladin&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hamzamiladin&layout=compact&langs_count=7&theme=tokyonight"/>
-</div>
+**Portfolio:** [hamzamiladin.vercel.app](https://hamzamiladin.vercel.app)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,typescript,rust,cs,react,nextjs,docker&theme=dark" alt="skills"/>
+- **[Vulnchain](https://github.com/hamza-miladin-symphonygroup/Vulnchain)**: self-hosted scanner that turns Semgrep and Joern findings into multi-step attack chains
+- **[naptrace](https://github.com/hamza-miladin-symphonygroup/naptrace)**: Rust tool that takes a CVE patch and finds structurally similar vulnerable code
+
+**Daily tools:** AWS, Terraform, OpenTofu, Terragrunt, GitHub Actions, Docker, PostgreSQL, Python, TypeScript, Rust
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,terraform,githubactions,docker,linux,cloudflare,postgres,python,ts,rust&theme=dark" alt="AWS, Terraform, GitHub Actions, Docker, Linux, Cloudflare, PostgreSQL, Python, TypeScript, Rust"/>
 </p>
-
-##
-
-<div align="center">
-  <img src="https://github.com/hamzamiladin/hamzamiladin/blob/output/github-contribution-grid-snake-dark.svg" alt="snake animation"/>
-</div>
